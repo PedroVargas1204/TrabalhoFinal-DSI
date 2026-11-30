@@ -1,0 +1,14 @@
+movieId,title,genres
+1,Toy Story (1995),Adventure|Animation|Children|Comedy
+2,Finding Nemo (2003),Adventure|Animation|Children|Comedy
+3,Shrek (2001),Adventure|Animation|Children|Comedy|Fantasy
+4,"Monsters, Inc. (2001)",Adventure|Animation|Children|Comedy|Fantasy
+5,"Matrix, The (1999)",Action|Sci-Fi|Thriller
+6,Terminator 2: Judgment Day (1991),Action|Sci-Fi
+7,Alien (1979),Horror|Sci-Fi
+8,Blade Runner (1982),Action|Sci-Fi|Thriller
+9,Titanic (1997),Drama|Romance
+10,"Notebook, The (2004)",Drama|Romance
+11,Pride & Prejudice (2005),Drama|Romance
+12,Casablanca (1942),Drama|Romance|War
+13,Untitled Experiment,(no genres listed)

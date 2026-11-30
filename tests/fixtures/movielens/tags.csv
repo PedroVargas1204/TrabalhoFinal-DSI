@@ -1,0 +1,10 @@
+userId,movieId,tag,timestamp
+1,1,pixar,1500000001
+2,1,Pixar,1500000002
+1,2,pixar,1500000003
+1,2,ocean,1500000004
+4,5,cyberpunk,1500000005
+5,8,cyberpunk,1500000006
+5,8,dystopia,1500000007
+6,5,dystopia,1500000008
+7,9,ship,1500000009

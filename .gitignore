@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Banco local e configurações
+storage/
+*.db
+*.db-shm
+*.db-wal
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

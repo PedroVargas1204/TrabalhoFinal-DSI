@@ -1,0 +1,32 @@
+# Sobe a API:            docker compose up --build
+# Roda os testes:        docker compose --profile test run --rm tests
+# Swagger UI:            http://localhost:8000/docs
+services:
+  api:
+    build:
+      context: .
+      target: runtime
+      args:
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-python:3.12-slim}
+    image: recomendador-filmes:latest
+    container_name: recomendador-api
+    ports:
+      - "${API_PORT:-8000}:8000"
+    environment:
+      RECSYS_SEED_ON_STARTUP: "true"
+      # Hiperparâmetros podem ser ajustados sem rebuild, por exemplo:
+      # RECSYS_POPULARITY_WEIGHT: "0.3"
+    volumes:
+      - recsys-storage:/app/storage
+    restart: unless-stopped
+
+  tests:
+    build:
+      context: .
+      target: test
+      args:
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-python:3.12-slim}
+    profiles: ["test"]
+
+volumes:
+  recsys-storage:
